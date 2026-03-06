@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Admission Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <div class="title">🎓 Student Admission Portal</div>
+        <div class="subtitle">Enter student details to generate an official email</div>
+      </div>
+      <div class="pill">JBU</div>
+    </div>
+
+    <div class="card-body">
+      <form action="emailcreator.php" method="POST">
+
+        <div class="field">
+          <label>First Name</label>
+          <input type="text" name="firstname" placeholder="First Name" required>
+        </div>
+
+        <div class="field">
+          <label>Last Name</label>
+          <input type="text" name="lastname" placeholder="Last Name" required>
+        </div>
+
+        <div class="field">
+          <label>Date of Birth</label>
+          <input type="date" name="dob" required>
+        </div>
+
+        <div class="field">
+          <label>Department</label>
+          <select name="department" required>
+            <option value="">Select Department</option>
+            <option value="cs">Computer Science</option>
+            <option value="it">Information Technology</option>
+            <option value="ee">Electrical Engineering</option>
+            <option value="me">Mechanical Engineering</option>
+          </select>
+        </div>
+
+        <button class="btn" type="submit">Generate Student Email</button>
+
+      </form>
+    </div>
+  </div>
+</body>
+</html>
